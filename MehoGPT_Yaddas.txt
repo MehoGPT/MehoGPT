@@ -1,0 +1,100 @@
+dünyada neçə okeyan var?|Dünyada 4 okeyan var
+http ilə https arasındakı əsas fərq nədir?|HTTP məlumatları şifrələmədən göndərir. HTTPS isə SSL/TLS vasitəsilə məlumatları şifrələyir və daha təhlükəsiz əlaqə yaradır. Buna görə giriş məlumatları, parollar və digər həssas məlumatlar HTTPS ilə daha təhlükəsiz ötürülür.
+api nədir?|API (Application Programming Interface) proqramların bir-biri ilə əlaqə saxlamasını təmin edən qaydalar toplusudur. API vasitəsilə bir proqram başqa proqramdan və ya xidmətdən məlumat ala və ya ona məlumat göndərə bilər.
+kompilyator (compiler) ilə i̇nterpreter (interpreter) arasındakı fərq nədir?|Kompilyator proqramın bütün kodunu əvvəlcədən maşın dilinə çevirir və sonra işlədir. İnterpreter isə kodu sətir-sətir oxuyur, tərcümə edir və dərhal icra edir.
+hash nədir?|Hash verilənləri sabit uzunluqlu bir dəyərə çevirən alqoritmin nəticəsidir. Eyni məlumat həmişə eyni hash-i yaradır, amma məlumatda kiçik bir dəyişiklik olsa belə hash tamamilə dəyişir. Hash əsasən parolların saxlanılması, fayl bütövlüyünün yoxlanılması və məlumatların müqayisəsi üçün istifadə olunur.
+json nədir?|JSON (JavaScript Object Notation) insanlar və proqramlar tərəfindən asan oxunan məlumat mübadiləsi formatıdır. O, açar–dəyər cütləri və massivlərdən istifadə edərək məlumatları strukturlaşdırılmış şəkildə saxlayır. JSON API-lərdə, konfiqurasiya fayllarında və məlumat mübadiləsində geniş istifadə olunur.
+alqoritm nədir?|Alqoritm müəyyən bir problemi həll etmək və ya məqsədə çatmaq üçün addım-addım yerinə yetirilən dəqiq təlimatlar ardıcıllığıdır. Alqoritmlər proqramlaşdırmanın əsasını təşkil edir və düzgünlük, səmərəlilik və aydınlıq prinsiplərinə əsaslanır.
+rekursiya nədir?|Rekursiya funksiyanın özünü birbaşa və ya dolayı yolla çağırdığı proqramlaşdırma üsuludur. Rekursiv funksiyada sonsuz dövrənin qarşısını almaq üçün mütləq dayanma şərti (base case) olmalıdır.
+verilənlər bazası (database) nədir?|Verilənlər bazası məlumatları sistemli şəkildə saxlamaq, idarə etmək, axtarmaq və dəyişdirmək üçün istifadə olunan strukturlu məlumat toplusudur. Verilənlər bazaları proqramlarda məlumatların təhlükəsiz və səmərəli idarə olunmasını təmin edir.
+maşın öyrənməsi (machine learning) nədir?|Maşın öyrənməsi kompüterlərin açıq şəkildə proqramlaşdırılmadan məlumatlardan nümunələr taparaq öyrənməsini və qərarlar verməsini təmin edən süni intellekt sahəsidir. Alqoritmlər verilənlərdən istifadə edərək öz performansını yaxşılaşdıra bilir.
+süni intellekt nədir?|Süni intellekt kompüterlərin insan zəkasına bənzər şəkildə öyrənmə, məntiq yürütmə, məlumat analiz etmə və problemləri həll etmə qabiliyyətlərini yaratmağa çalışan kompüter elmləri sahəsidir.
+süni neyron şəbəkə nədir?|Süni neyron şəbəkə insan beynindəki neyronların iş prinsipindən ilhamlanaraq yaradılmış hesablama modelidir. O, məlumatlardan nümunələr öyrənərək təsnifat, proqnozlaşdırma və qərarvermə kimi tapşırıqları yerinə yetirə bilir.
+bulud texnologiyası nədir?|Bulud texnologiyası məlumatların, proqramların və hesablama resurslarının internet üzərindən uzaq serverlərdə saxlanılması və istifadə edilməsidir. Bu texnologiya istifadəçilərə məlumatlara və xidmətlərə müxtəlif cihazlardan giriş imkanı verir.
+əməliyyat sistemi nədir?|Əməliyyat sistemi kompüterin aparat hissələri ilə proqramlar arasında əlaqə yaradan və kompüter resurslarını idarə edən əsas proqram təminatıdır. O, faylların idarə olunması, yaddaşın bölüşdürülməsi və proqramların işlədilməsi kimi funksiyaları yerinə yetirir.
+şifrələmə nədir?|Şifrələmə məlumatları xüsusi üsulla dəyişdirərək onu icazəsiz şəxslər üçün oxunmaz hala gətirmə prosesidir. Şifrələmə məlumatların məxfiliyini və təhlükəsizliyini qorumaq üçün istifadə olunur.
+fayl sistemi nədir?|Fayl sistemi məlumatların yaddaş qurğusunda (məsələn, diskdə) necə saxlanılmasını, təşkil edilməsini və idarə olunmasını təmin edən sistemdir. O, faylların yaradılması, silinməsi, axtarılması və qorunması üçün istifadə olunur.
+virtual yaddaş nədir?|Virtual yaddaş əməliyyat sisteminin RAM kifayət etmədikdə disk yaddaşının bir hissəsini əlavə yaddaş kimi istifadə etməsidir. Bu üsul daha çox proqramın işləməsinə imkan verir, amma RAM-dan daha yavaşdır.
+prosessor keş yaddaşı nədir?|Prosessor keş yaddaşı prosessorun tez-tez istifadə etdiyi məlumatları müvəqqəti saxlayan çox sürətli yaddaşdır. O, prosessorun RAM-a müraciət etmə ehtiyacını azaldaraq əməliyyatların daha sürətli yerinə yetirilməsinə kömək edir.
+kompüter şəbəkəsi nədir?|Kompüter şəbəkəsi iki və ya daha çox cihazın məlumat mübadiləsi və resurs paylaşımı üçün bir-birinə qoşulduğu sistemdir. Şəbəkələr məlumatların ötürülməsini və cihazların birlikdə işləməsini təmin edir.
+i̇nternet nədir?|İnternet dünya üzrə milyonlarla cihazı birləşdirən və məlumat mübadiləsini təmin edən qlobal kompüter şəbəkəsidir.
+wi-fi nədir?|Wi-Fi cihazların simsiz şəkildə şəbəkəyə qoşulmasını təmin edən texnologiyadır.
+virus nədir?|Virus kompüterə zərər vermək, məlumatları dəyişdirmək və ya sistemin işinə mane olmaq üçün hazırlanmış zərərli proqram növüdür.
+proqram təminatı nədir?|Proqram təminatı kompüterdə işləyən proqramlar və onları idarə edən proqram komponentlərinin ümumi adıdır.
+süni intellekt necə öyrənir?|Süni intellekt məlumatları analiz edərək nümunələri tapır və həmin nümunələrdən istifadə edərək nəticələr çıxarmağı öyrənir.
+brauzer nədir?|Brauzer internetdə veb səhifələrə daxil olmaq, məlumatları görüntüləmək və onlayn xidmətlərdən istifadə etmək üçün istifadə olunan proqramdır.
+server nədir?|Server digər cihazlara məlumat, xidmət və resurs təqdim edən güclü kompüter və ya proqram sistemidir.
+ip ünvanı nədir?|IP ünvanı şəbəkədə bir cihazı tanımaq və ona məlumat göndərmək üçün istifadə olunan unikal ünvandır.
+ram ilə yaddaş (disk) arasındakı fərq nədir?|RAM işləyən proqramlar üçün müvəqqəti yaddaşdır. Disk yaddaşı isə məlumatları uzun müddət saxlamaq üçün istifadə olunur.
+fayl nədir?|Fayl məlumatların kompüterdə saxlanıldığı vahiddir. Fayllar mətn, şəkil, video, proqram və digər məlumatları ehtiva edə bilər.
+qovluq nədir?|Qovluq faylları və digər qovluqları nizamlı şəkildə saxlamaq üçün istifadə olunan yaddaş bölməsidir.
+sürücü yəni driver nədir?|Sürücü əməliyyat sisteminin aparat qurğuları ilə əlaqə yaratmasını təmin edən proqramdır.
+yeniləmə nədir?|Yeniləmə proqramın və ya əməliyyat sisteminin xətaları düzəltmək, təhlükəsizliyi artırmaq və yeni xüsusiyyətlər əlavə etmək üçün yenilənmiş versiyasının quraşdırılmasıdır.
+firewall nədir?|Firewall şəbəkə trafikini yoxlayan və icazəsiz girişlərin qarşısını almağa kömək edən təhlükəsizlik sistemidir.
+zərərli proqram nedir?|Zərərli proqram kompüterə, məlumatlara və ya istifadəçiyə zərər vermək məqsədi ilə hazırlanmış proqram təminatıdır.
+kukilər yəni cookie nədir?|Kukilər veb saytların istifadəçi haqqında müəyyən məlumatları brauzerdə saxlamaq üçün istifadə etdiyi kiçik məlumat fayllarıdır. Onlar giriş məlumatlarını, seçimləri və istifadəçi seçimlərini yadda saxlamağa kömək edir.
+şəbəkə protokolu nədir?|Şəbəkə protokolu cihazların şəbəkə üzərindən necə əlaqə saxlamasını və məlumat mübadiləsi etməsini müəyyən edən qaydalar toplusudur.
+məlumat nədir?|Məlumat emal edilə, saxlanıla və ötürülə bilən faktlar, rəqəmlər, mətnlər və digər informasiyalardır.
+kod nədir?|Kod kompüterə müəyyən əməliyyatları yerinə yetirməyi bildirən proqramlaşdırma dilində yazılmış əmrlər toplusudur.
+açıq mənbə nədir?|Açıq mənbə proqramın mənbə kodunun istifadəçilər üçün əlçatan olduğu və dəyişdirilə bildiyi proqram təminatı modelidir.
+şifrə nədir?|Şifrə istifadəçinin hesabını və məlumatlarını qorumaq üçün istifadə etdiyi gizli simvollar ardıcıllığıdır.
+i̇stifadəçi interfeysi nədir?|İstifadəçi interfeysi insanın proqram və ya cihazla qarşılıqlı əlaqə yaratdığı görünən hissədir. Buraya düymələr, menyular və digər idarəetmə elementləri daxildir.
+alqoritmin mürəkkəbliyi nədir?|Alqoritmin mürəkkəbliyi alqoritmin işləməsi üçün lazım olan vaxt və yaddaş resurslarının məlumat ölçüsünə görə necə dəyişdiyini göstərir.
+proqramlaşdırma dili nədir?|Proqramlaşdırma dili kompüter proqramları yaratmaq üçün istifadə olunan xüsusi qaydalar və əmrlər sistemidir.
+kompüter təhlükəsizliyi nədir?|Kompüter təhlükəsizliyi kompüterləri, proqramları və məlumatları icazəsiz girişdən, zərərli təsirlərdən və məlumat itkisindən qoruma üsullarıdır.
+kompüter niyə yavaşlayır?|Kompüter çox proqram işlədikdə, yaddaş dolduqda, sistem fayllarında problemlər olduqda və ya aparat hissələri zəif olduqda yavaşlaya bilər.
+virusdan necə qorunmaq olar?|Viruslardan qorunmaq üçün etibarlı proqramlardan istifadə etmək, şübhəli faylları açmamaq, sistem və proqramları yeniləmək lazımdır.
+parol necə təhlükəsiz olmalıdır?|Təhlükəsiz parol uzun, təxmin edilməsi çətin və müxtəlif simvollardan ibarət olmalıdır. Eyni parolu bir neçə hesabda istifadə etmək məsləhət deyil.
+niyə kompüter qızır?|Kompüter prosessor, qrafik prosessor və digər hissələr işləyərkən istilik yaradır. Soyutma sistemi bu istiliyi azaltmağa kömək edir.
+məlumat itkisi nədir?|Məlumat itkisi faylların silinməsi, cihazın zədələnməsi və ya texniki problemlər səbəbindən məlumatların itirilməsidir.
+kompüter necə işləyir?|Kompüter məlumatları qəbul edir, onları prosessor vasitəsilə emal edir və nəticəni istifadəçiyə təqdim edir. Bu proses aparat və proqram təminatının birlikdə işləməsi ilə həyata keçirilir.
+kompüterin əsas hissələri hansılardır?|Kompüterin əsas hissələrinə prosessor, ana plata, RAM, yaddaş qurğusu, qrafik kartı, enerji bloku və giriş-çıxış qurğuları daxildir.
+i̇nformasiya təhlükəsizliyi nədir?|İnformasiya təhlükəsizliyi məlumatların icazəsiz girişdən, dəyişdirilmədən və itkidən qorunmasını təmin edən tədbirlər toplusudur.
+backup nədir?|Backup məlumatların ehtiyat nüsxəsinin yaradılmasıdır. Bu, məlumat itkisi zamanı onları bərpa etməyə imkan verir.
+tətbiq nədir?|Tətbiq müəyyən bir işi yerinə yetirmək üçün hazırlanmış proqramdır. Tətbiqlər kompüter, telefon və digər cihazlarda istifadə olunur.
+mobil telefon nədir?|Mobil telefon simsiz rabitə vasitəsilə əlaqə saxlamağa, məlumat emal etməyə və müxtəlif proqramlardan istifadə etməyə imkan verən elektron cihazdır.
+bulud yaddaşı nədir?|Bulud yaddaşı məlumatların internet üzərindən uzaq serverlərdə saxlanılması və müxtəlif cihazlardan əldə edilməsini təmin edən xidmətdir.
+bluetooth nədir?|Bluetooth cihazlar arasında qısa məsafədə simsiz məlumat ötürülməsini təmin edən texnologiyadır.
+qr kod nədir?|QR kod məlumatları sürətli oxumaq üçün istifadə olunan ikiölçülü kod növüdür. O, mətn, keçid və digər məlumatları saxlaya bilər.
+usb nədir?|USB cihazları birləşdirmək, məlumat ötürmək və enerji vermək üçün istifadə olunan standart əlaqə texnologiyasıdır.
+wi-fi niyə işləmir?|Wi-Fi modem, şəbəkə ayarları, siqnal zəifliyi və ya cihaz problemləri səbəbindən işləməyə bilər.
+kompüterə proqram necə yüklənir?|Proqram yükləmək üçün proqramın etibarlı mənbədən quraşdırma faylı əldə edilir və quraşdırma addımları yerinə yetirilir.
+fayl necə silinir?|Fayl silmək üçün fayl seçilir və silmə əmri verilir. Silinmiş fayllar bəzən bərpa edilə bilər.
+kompüter necə söndürülür?|Kompüter əməliyyat sistemindəki söndürmə seçimi ilə təhlükəsiz şəkildə bağlanmalıdır.
+ekran niyə qara olur?|Ekranın qara olması enerji problemi, kabel problemi, qrafik kartı problemi və ya sistem xətaları səbəbindən baş verə bilər.
+kompüter yaddaşı necə artırılır?|Kompüter yaddaşı əlavə RAM quraşdırmaqla və ya daha böyük yaddaş qurğusu istifadə etməklə artırıla bilər.
+tətbiq niyə açılmır?|Tətbiq uyğun olmayan sistem, çatışmayan fayllar, yaddaş çatışmazlığı və ya proqram xətaları səbəbindən açılmaya bilər.
+kompüterə şifrə necə qoyulur?|Kompüterə şifrə qoymaq istifadəçi hesabının ayarlarından təhlükəsizlik parolu yaratmaqla həyata keçirilir.
+ekran görüntüsü necə alınır?|Ekran görüntüsü ekranda görünən məlumatın şəkil kimi saxlanılmasıdır. Bu funksiya əməliyyat sisteminin və ya xüsusi proqramların köməyi ilə istifadə olunur. düymələr Windows + shift + s
+yaddaş niyə dolur?|Yaddaş çoxlu fayllar, proqramlar, sistem məlumatları və müvəqqəti fayllar saxlanıldığı üçün dolur.
+i̇nternet sürəti nədir?|İnternet sürəti məlumatların internet üzərindən ötürülmə sürətidir və adətən saniyədə ötürülən məlumat miqdarı ilə ölçülür.
+modem nədir?|Modem internet bağlantısını təmin edən və məlumatların ötürülməsini həyata keçirən cihazdır.
+tətbiq yenilənməsi nədir?|Tətbiq yenilənməsi proqramın səhvlərini düzəltmək, təhlükəsizliyini artırmaq və yeni imkanlar əlavə etmək üçün yeni versiyasının quraşdırılmasıdır.
+kompüter niyə donur?|Kompüter yaddaş çatışmazlığı, proqram xətaları, həddindən artıq yüklənmə və ya aparat problemləri səbəbindən dona bilər.
+məlumat strukturu nədir?|Məlumat strukturu məlumatları səmərəli saxlamaq, təşkil etmək və onlarla işləmək üçün istifadə olunan üsuldur. Proqramların daha sürətli və düzgün işləməsinə kömək edir.
+süni intellekt modeli nədir?|Süni intellekt modeli məlumatlardan öyrənərək müəyyən tapşırıqları yerinə yetirən riyazi və hesablama sistemidir.
+təlim verilənləri nədir?|Təlim verilənləri süni intellekt sisteminin nümunələrdən öyrənməsi üçün istifadə olunan məlumat toplusudur.
+verilənlər bazası idarəetmə sistemi nədir?|Verilənlər bazası idarəetmə sistemi məlumat bazalarını yaratmaq, idarə etmək, qorumaq və məlumatlara giriş təmin etmək üçün istifadə olunan proqram sistemidir.
+Açıq mənbəli proqram təminatı nədir?|Açıq mənbəli proqram təminatı mənbə kodu istifadəçilər üçün açıq olan və dəyişdirilə bilən proqram təminatıdır.
+robototexnika nədir?|Robototexnika robotların hazırlanması, proqramlaşdırılması və idarə olunması ilə məşğul olan elm və texnologiya sahəsidir.
+kvant kompüter nədir?|Kvant kompüter klassik kompüterlərdən fərqli olaraq kvant mexanikasının prinsiplərindən istifadə edən və bəzi mürəkkəb məsələləri həll etmək üçün hazırlanmış hesablama sistemidir.
+maşın öyrənməsi alqoritmi nədir?|Maşın öyrənməsi alqoritmi məlumatlardan nümunələr taparaq nəticə çıxarmağı və müəyyən tapşırıqları yerinə yetirməyi təmin edən üsuldur.
+təbii dil emalı nədir?|Təbii dil emalı kompüterlərin insan dilini anlamaq, analiz etmək və yaratmaq qabiliyyətini öyrənən süni intellekt sahəsidir.
+kompüter görməsi nədir?|Kompüter görməsi kompüterlərin şəkil və videolardan məlumat əldə etməsini və onları analiz etməsini təmin edən süni intellekt sahəsidir.
+neyron şəbəkənin təbəqəsi nədir?|Neyron şəbəkənin təbəqəsi məlumatların emal edildiyi və növbəti mərhələyə ötürüldüyü neyron qruplarından ibarət hissədir.
+parametr nədir?|Parametr sistemin davranışını müəyyən edən və öyrənmə zamanı dəyişə bilən daxili dəyərdir.
+modelin öyrədilməsi nədir?|Modelin öyrədilməsi süni intellekt modelinin verilənlərdən istifadə edərək düzgün nəticələr verməyi öyrənməsi prosesidir.
+proqram təminatı arxitekturası nədir?|Proqram təminatı arxitekturası proqram sisteminin hissələrinin quruluşunu, əlaqələrini və işləmə prinsipini müəyyən edən dizayndır.
+dərin öyrənmə nədir?|Dərin öyrənmə çoxsaylı neyron şəbəkə təbəqələrindən istifadə edərək mürəkkəb məlumatlardan nümunələr öyrənən süni intellekt üsuludur.
+verilənlərin analizi nədir?|Verilənlərin analizi məlumatları araşdıraraq faydalı məlumatlar, nümunələr və nəticələr əldə etmə prosesidir.
+kriptoqrafiya nədir?|Kriptoqrafiya məlumatların təhlükəsizliyini təmin etmək üçün şifrələmə və riyazi üsullardan istifadə edən elmdir.
+alqoritmik düşüncə nədir?|Alqoritmik düşüncə problemləri addımlara bölmək, məntiqi həll yolları tapmaq və səmərəli üsullar qurmaq bacarığıdır.
+api açarı nədir?|API açarı proqramın müəyyən bir xidmətə giriş icazəsini təsdiqləmək üçün istifadə olunan xüsusi identifikasiya kodudur.
+süni intellektdə təlim və test məlumatları nədir?|Təlim məlumatları modelin öyrənməsi üçün, test məlumatları isə modelin öyrəndiklərini yoxlamaq üçün istifadə olunan məlumatlardır.
+əməliyyat sistemi nüvəsi nədir?|Nüvə əməliyyat sisteminin əsas hissəsidir və aparat resurslarını, yaddaşı və prosesləri idarə edir.
+proses nədir?|Proses kompüterdə işləyən proqramın icra olunan vəziyyətidir. Əməliyyat sistemi prosesləri idarə edir.
+paralel hesablama nədir?|Paralel hesablama bir neçə hesablama əməliyyatının eyni vaxtda yerinə yetirilməsi üsuludur. Bu, mürəkkəb məsələlərin daha sürətli həllinə kömək edir.
+məlumat sıxlaşdırılması nədir?|Məlumat sıxlaşdırılması faylların ölçüsünü azaltmaq üçün məlumatların daha yığcam formada saxlanılması prosesidir.
+i̇nternet protokolu nədir?|İnternet protokolu cihazların internet üzərindən məlumat göndərməsi və qəbul etməsi üçün istifadə olunan qaydalar sistemidir.
+rəqəmsal iz nədir?|Rəqəmsal iz insanın internetdə və rəqəmsal cihazlarda fəaliyyəti nəticəsində yaranan məlumat izləridir.
+verilənlər strukturu ilə verilənlər bazası arasındakı fərq nədir?|Verilənlər strukturu proqram daxilində məlumatların yaddaşda necə təşkil olunmasını və idarə edilməsini təmin edir. Verilənlər bazası isə böyük həcmdə məlumatların uzunmüddətli saxlanılması, axtarılması və idarə olunması üçün istifadə olunur.
